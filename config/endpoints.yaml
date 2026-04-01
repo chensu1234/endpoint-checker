@@ -1,0 +1,54 @@
+# endpoint-checker configuration
+# All endpoints to monitor
+
+# Global settings
+global_timeout: 10  # Default timeout per request (seconds)
+slack_webhook: ""    # Slack webhook URL for alerts
+webhook_url: ""      # Generic webhook URL
+log_file: "./log/endpoint-checker.log"
+
+# Endpoints to monitor
+endpoints:
+  # ── Public APIs ──────────────────────────────────
+  - name: GitHub API
+    url: https://api.github.com
+    method: GET
+    timeout: 10
+    expected_status: 200
+    interval: 120
+    description: Check GitHub API availability
+
+  - name: Cloudflare DNS
+    url: https://1.1.1.1/cdn-cgi/trace
+    method: GET
+    timeout: 5
+    expected_status: 200
+    interval: 60
+    description: Cloudflare DNS + CDN check
+
+  - name: Google DNS
+    url: https://dns.google
+    method: GET
+    timeout: 5
+    expected_status: 200
+    interval: 60
+    description: Google Public DNS check
+
+  # ── Local Services ───────────────────────────────
+  - name: Local HTTP Service
+    url: http://localhost:8080/health
+    method: GET
+    timeout: 3
+    expected_status: 200
+    interval: 30
+    description: Local application health endpoint
+
+  # ── Webhook Test ──────────────────────────────────
+  # Uncomment and configure to test your webhook:
+  # - name: My Webhook
+  #   url: https://hooks.slack.com/services/YOUR/WEBHOOK/URL
+  #   method: POST
+  #   body: '{"text":"endpoint-checker test"}'
+  #   timeout: 5
+  #   expected_status: 200
+  #   interval: 300
