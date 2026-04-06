@@ -2,8 +2,8 @@
 
 > A lightweight, configurable HTTP/HTTPS endpoint monitoring tool with health checks, latency measurement, and alerting.
 
-[![Go Version](https://img.shields.io/github/go-mod/go-version/user/endpoint-checker)](go.mod)
-[![License](https://img.shields.io/github/license/user/endpoint-checker)](LICENSE)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/chensu1234/endpoint-checker)](go.mod)
+[![License](https://img.shields.io/github/license/chensu1234/endpoint-checker)](LICENSE)
 
 ## ✨ Features
 
@@ -24,7 +24,7 @@
 **From Source**
 
 ```bash
-git clone https://github.com/user/endpoint-checker.git
+git clone https://github.com/chensu1234/endpoint-checker.git
 cd endpoint-checker
 go build -o bin/endpoint-checker ./cmd/checker
 ```
@@ -32,7 +32,7 @@ go build -o bin/endpoint-checker ./cmd/checker
 **Using Go Install**
 
 ```bash
-go install github.com/user/endpoint-checker/cmd/checker@latest
+go install github.com/chensu1234/endpoint-checker/cmd/checker@latest
 ```
 
 ### Configuration
