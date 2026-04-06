@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/user/endpoint-checker/internal/checker"
+	"github.com/chensu1234/endpoint-checker/internal/checker"
 )
 
 // Store holds recent check results in memory

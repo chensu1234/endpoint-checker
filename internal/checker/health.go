@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/user/endpoint-checker/internal/config"
+	"github.com/chensu1234/endpoint-checker/internal/config"
 )
 
 // Result holds the outcome of a health check

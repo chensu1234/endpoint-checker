@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/user/endpoint-checker/internal/checker"
-	"github.com/user/endpoint-checker/internal/config"
+	"github.com/chensu1234/endpoint-checker/internal/checker"
+	"github.com/chensu1234/endpoint-checker/internal/config"
 )
 
 // Notifier handles sending notifications to configured channels
