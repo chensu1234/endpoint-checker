@@ -1,0 +1,37 @@
+# Global check interval (in seconds)
+check_interval: 60
+
+# List of endpoints to monitor
+endpoints:
+  # Example: Check GitHub API status
+  - name: "github-api"
+    url: "https://api.github.com/health"
+    method: "GET"
+    expected_status: 200
+    timeout: 10
+    interval: 120
+    headers:
+      User-Agent: "endpoint-checker/1.0"
+
+  # Example: Check a custom API endpoint
+  - name: "my-service"
+    url: "https://api.example.com/healthz"
+    method: "GET"
+    expected_status: 200
+    timeout: 5
+    interval: 60
+
+  # Example: Check a website
+  - name: "main-website"
+    url: "https://example.com"
+    method: "HEAD"
+    expected_status: 200
+    timeout: 10
+    interval: 300
+
+# Notification settings
+notifications:
+  webhook:
+    enabled: false
+    url: "https://hooks.example.com/endpoint-checker"
+    retry: 3
